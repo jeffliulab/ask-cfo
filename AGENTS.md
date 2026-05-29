@@ -1,24 +1,24 @@
 # Ask CFO — Agent 规则入口
 
-本项目遵守 [`~/Local_Root/agent-rules/agent-rules/`](../agent-rules/agent-rules/) 的统一规范。
+本项目遵守 [`~/Local_Root/agent-rules/agent-rules/`](../../agent-rules/agent-rules/) 的统一规范。
 
 ## 项目类型
 
 **fullstack-app** —— 后端 FastAPI + 前端 Next.js。三栏 IDE 形态借鉴姐妹项目
 [`fin-pilot`](https://github.com/jeffliulab/fin-pilot)（v0.1.0 commit `ac6f87c`）。
 
-按 [`paths/fullstack-app.md`](../agent-rules/agent-rules/paths/fullstack-app.md) 阅读顺序：
+按 [`paths/fullstack-app.md`](../../agent-rules/agent-rules/paths/fullstack-app.md) 阅读顺序：
 
-1. [`GLOBAL.md`](../agent-rules/agent-rules/GLOBAL.md)
-2. [`principles/architecture.md`](../agent-rules/agent-rules/principles/architecture.md)
-3. [`principles/engineering.md`](../agent-rules/agent-rules/principles/engineering.md)
-4. [`stacks/python-backend.md`](../agent-rules/agent-rules/stacks/python-backend.md)
-5. [`stacks/frontend.md`](../agent-rules/agent-rules/stacks/frontend.md)
-6. [`workflows/local-dev.md`](../agent-rules/agent-rules/workflows/local-dev.md) — 启动 dev server 必读（端口 + CORS）
-7. [`workflows/git.md`](../agent-rules/agent-rules/workflows/git.md)
-8. [`workflows/quality.md`](../agent-rules/agent-rules/workflows/quality.md)
-9. [`workflows/rapid-versioning.md`](../agent-rules/agent-rules/workflows/rapid-versioning.md) — pre-1.0 轻量版本管理
-10. [`workflows/github.md`](../agent-rules/agent-rules/workflows/github.md)（公开仓库）
+1. [`GLOBAL.md`](../../agent-rules/agent-rules/GLOBAL.md)
+2. [`principles/architecture.md`](../../agent-rules/agent-rules/principles/architecture.md)
+3. [`principles/engineering.md`](../../agent-rules/agent-rules/principles/engineering.md)
+4. [`stacks/python-backend.md`](../../agent-rules/agent-rules/stacks/python-backend.md)
+5. [`stacks/frontend.md`](../../agent-rules/agent-rules/stacks/frontend.md)
+6. [`workflows/local-dev.md`](../../agent-rules/agent-rules/workflows/local-dev.md) — 启动 dev server 必读（端口 + CORS）
+7. [`workflows/git.md`](../../agent-rules/agent-rules/workflows/git.md)
+8. [`workflows/quality.md`](../../agent-rules/agent-rules/workflows/quality.md)
+9. [`workflows/rapid-versioning.md`](../../agent-rules/agent-rules/workflows/rapid-versioning.md) — pre-1.0 轻量版本管理
+10. [`workflows/github.md`](../../agent-rules/agent-rules/workflows/github.md)（公开仓库）
 
 ## 项目专属约定
 
@@ -35,7 +35,7 @@
 
 ### 端口分配（启动 dev server 前必读）
 
-按 [agent-rules / workflows/local-dev.md](../agent-rules/agent-rules/workflows/local-dev.md)。**绝不假设默认端口空闲**；**绝不 kill 别的项目的进程**。
+按 [agent-rules / workflows/local-dev.md](../../agent-rules/agent-rules/workflows/local-dev.md)。**绝不假设默认端口空闲**；**绝不 kill 别的项目的进程**。
 
 | 服务 | 默认 | 探测段 | env 覆盖 |
 |---|---|---|---|
