@@ -1,21 +1,25 @@
 # Ask CFO 版本总览
 
+> 📦 **项目已封存于 v0.1.0，不再维护**（开发期 2026-04-24 至 2026-05-29）。
+> 下面「已完成」一节是实际交付的内容；「原计划」一节保留当初的路线图存档，
+> 但那些版本**一个都没有实施**。封存说明见 [`README_zh.md`](README_zh.md)。
+
 > 按 [agent-rules / workflows/rapid-versioning.md](https://github.com/jeffliulab/agent-rules) 的 pre-1.0 轻量模式。
 > 详细任务清单见 [`docs/NEXT_STEPS.md`](docs/NEXT_STEPS.md)。每个版本的开发日志见 [`docs/versions/`](docs/versions/)。
 
-## 当前开发
+## 已停工
 
 ```
 v0.2.0   凭证录入：拍发票 → OCR → AI 草拟分录 + 准则引用 + 税务标记
          OCR provider：腾讯云 + GPT-4o vision fallback
-         任务清单 + 日志：docs/versions/v0.2.0-开发中.md
-         开始日期：待 ack
+         状态：从未启动 —— 项目在这一步停工
 ```
 
-## 计划中
+## 原计划（未实施）
 
-> 路线图于 2026-04-25 锁定，详见 [完整执行计划](../../.claude/plans/0-1-0-4-0-5-0-6-rag-agent-hidden-russell.md)。
-> 全程不引入 vector DB / embedding，v0.5/v0.6 用现代 agent 方法（sub-agents / plan-execute-reflect / skill-based memory / MCP）。
+> 路线图于 2026-04-25 锁定，随项目封存作废。当初的设想是全程不引入
+> vector DB / embedding，v0.5/v0.6 用现代 agent 方法
+> （sub-agents / plan-execute-reflect / skill-based memory / MCP）。
 
 ```
 v0.2.0P  凭证录入（拍发票 → OCR → AI 草拟分录 + 准则引用 + 税务标记）        7d

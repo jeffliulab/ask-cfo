@@ -1,5 +1,24 @@
 # Ask CFO · 财务版 Cursor
 
+> ## 📦 已封存 · 不再维护
+>
+> Ask CFO 是一个早期原型，开发期为 **2026-04-24 至 2026-05-29**，停在 v0.1.0。
+> 本仓库作为技术归档保留，也记录这个想法最初的样子。**不再接受 issue 与 PR。**
+>
+> **这个仓库里真实存在的东西**：三栏工作台壳子（从
+> [`fin-pilot`](https://github.com/jeffliulab/fin-pilot) 移植）+ 一个可用的
+> **法规问答 MVP**（基于 agent search 与多轮 `tool_use`）。下面 roadmap 里的另外
+> 四个模块——凭证录入、月结对账、财务报表、报税申报——**只做了设计，从未实现**；
+> 存储也只有 in-memory。下面那张模块表请当作**当初的计划**看，不是功能清单。
+>
+> **后来去哪了**：这个想法延续为 **Abacus**
+> （[abacus.jeffliulab.com](https://abacus.jeffliulab.com)），一个面向一人公司与
+> 小企业的记账与报税材料准备 AI agent。Abacus 是另起的项目，**不是本代码库的续作**
+> ——它面向不同的市场（美国小微企业）、用不同的技术栈（Next.js + Supabase），
+> 与 Ask CFO 不共享任何代码。
+>
+> 本仓库代码以 MIT 授权，可自由取用；不含任何部署密钥或服务器信息。
+
 > 借鉴姐妹项目 [`fin-pilot`](https://github.com/jeffliulab/fin-pilot)（同一形态做金融分析师工具）
 > 已验证的"三栏 AI 工作台"形态，让财务人员的凭证 / 月结 / 报税 / 法规检索日常被 AI 加速。
 
@@ -56,9 +75,10 @@ ask-cfo/
 
 ## 状态
 
-🚧 **v0.1.0 开发中**（2026-04-24 启动）。Framework 壳子从 fin-pilot v0.1.0
-（commit `ac6f87c`）复制；CFO 业务模块设计中（详见
-[docs/PRD.md §9](docs/PRD.md) 的 6 个待你拍板的决策，主要是 v0.1 先做哪个模块）。
+📦 **已封存于 v0.1.0。** 开发期 2026-04-24 至 2026-05-29，之后停止，不再维护。
+Framework 壳子从 fin-pilot v0.1.0（commit `ac6f87c`）复制，法规问答模块做到了可用的
+MVP；其余四个模块始终停留在设计阶段——[docs/PRD.md §9](docs/PRD.md) 里那 6 个待拍板
+的决策，就是停工时卡住实施的地方。后续项目见本文件顶部的封存说明。
 
 ## 快速开始
 
@@ -82,4 +102,5 @@ v0.1 模块实施待 PRD 决策 A + B（先做哪个）。
 
 ## License
 
-待定。
+[MIT](LICENSE) © 2026 Jeff Liu (jeffliulab)。可自由使用、修改、再分发；按现状提供，
+不含任何担保与技术支持。

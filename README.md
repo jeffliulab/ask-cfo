@@ -1,5 +1,29 @@
 # Ask CFO — Cursor for Accountants & CFOs
 
+> ## 📦 Archived — no longer maintained
+>
+> Ask CFO was an early prototype, developed **2026-04-24 to 2026-05-29** and
+> stopped at v0.1.0. It is preserved here as a technical archive and as a record
+> of where the idea started. **Issues and pull requests are not being accepted.**
+>
+> **What actually exists in this repo:** the three-pane workspace shell (ported
+> from [`fin-pilot`](https://github.com/jeffliulab/fin-pilot)) and a working
+> **法规问答 / regulation Q&A** MVP built on agent search plus multi-turn
+> `tool_use`. The other four modules in the roadmap below — bookkeeping,
+> month-end close, reports, and tax filing — were **designed but never
+> implemented**. Storage is in-memory only. Treat the roadmap table as the
+> original plan, not as a feature list.
+>
+> **What came after:** the idea continued as **Abacus**
+> ([abacus.jeffliulab.com](https://abacus.jeffliulab.com)), an AI agent for solo
+> and small businesses covering bookkeeping and tax-material preparation. Abacus
+> is a separate effort, not a continuation of this codebase — it targets a
+> different market (US small business) on a different stack (Next.js +
+> Supabase), and shares no code with Ask CFO.
+>
+> The code here is MIT-licensed and free to reuse. It contains no deployment
+> keys or server details.
+
 > "财务版 Cursor" — three-pane AI workspace for bookkeeping, month-end close,
 > tax filing, and regulation lookup. Borrows the proven UI shell from
 > sibling project [`fin-pilot`](https://github.com/jeffliulab/fin-pilot)
@@ -64,10 +88,13 @@ ask-cfo/
 
 ## Status
 
-🚧 **v0.1.0 in development** (started 2026-04-24). Framework shell
-copied from fin-pilot v0.1.0 (commit `ac6f87c`); CFO business modules
-to be designed (see [docs/PRD.md §9](docs/PRD.md) for the 6 open
-decisions blocking Day 1 implementation).
+📦 **Archived at v0.1.0.** Development ran 2026-04-24 to 2026-05-29 and then
+stopped; the project is no longer maintained. The framework shell was copied
+from fin-pilot v0.1.0 (commit `ac6f87c`), and the regulation Q&A module reached
+a working MVP. The remaining four modules never left the design stage —
+[docs/PRD.md §9](docs/PRD.md) still lists the 6 open decisions that were
+blocking implementation when work stopped. See the notice at the top of this
+file for what succeeded it.
 
 ## Quick start
 
@@ -92,4 +119,5 @@ build first).
 
 ## License
 
-TBD.
+[MIT](LICENSE) © 2026 Jeff Liu (jeffliulab). Free to use, modify, and
+redistribute; provided as is, with no warranty and no support.
